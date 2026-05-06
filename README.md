@@ -172,3 +172,4 @@ cd backend && node scripts/seed.js
 TransportInfo loyihasi — mahalliy jamoat transporti uchun ochiq manba axborot tizimi.
 # transport
 # transport
+# transport
